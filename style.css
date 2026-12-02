@@ -486,10 +486,36 @@ a:focus-visible {
   align-items: flex-start;
   padding: 30px;
   background: white;
+  color: #111;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
 .plan-card h2 {
   margin: 8px 0 12px;
+}
+
+.plan-card .eyebrow,
+.plan-card .plan-detail,
+.plan-card li {
+  transition: color 0.2s ease;
+}
+
+.plan-card:hover {
+  background: #090909;
+  color: white;
+}
+
+.plan-card:hover .eyebrow,
+.plan-card:hover .plan-detail,
+.plan-card:hover li {
+  color: #c3c0bb;
+}
+
+.plan-card:hover .plan-button {
+  border-color: white;
+  background: white;
+  color: #111;
+  box-shadow: 0 0 16px rgba(255, 255, 255, 0.35);
 }
 
 .plan-price {
@@ -545,18 +571,16 @@ a:focus-visible {
 .plan-card-featured {
   min-height: 430px;
   padding: 36px 30px;
-  background: #090909;
-  color: white;
 }
 
 .plan-card-featured .eyebrow,
 .plan-card-featured .plan-detail,
 .plan-card-featured li {
-  color: #c3c0bb;
+  transition: color 0.2s ease;
 }
 
 .plan-card-featured .plan-button {
-  border-color: white;
+  transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 @media (max-width: 820px) {
