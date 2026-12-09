@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Choose an Aurora membership and complete the registration form." />
+    <meta http-equiv="Content-Security-Policy" content="script-src 'none'; object-src 'none';" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Register — Aurora</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Aurora home">AURORA</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="stories.html">Stories</a>
+        <a href="about.html">About</a>
+        <a href="team.html">Our team</a>
+        <a href="membership.html">Membership</a>
+      </nav>
+      <a class="header-cta" href="membership.html">Back to plans</a>
+    </header>
+    <main class="register-main">
+      <section class="register-panel">
+        <p class="eyebrow">Join Aurora</p>
+        <h1>Registration form</h1>
+        <p class="register-note">
+          Registration is not connected on this demo site. Your details will
+          not be sent or stored.
+        </p>
+        <form class="register-form">
+          <label>
+            Full name
+            <input name="name" autocomplete="name" required />
+          </label>
+          <label>
+            Email address
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Membership plan
+            <select name="plan" required>
+              <option value="" selected>Choose a plan</option>
+              <option value="essential">Essential — $12 monthly</option>
+              <option value="club">Aurora Club — $25 monthly</option>
+              <option value="digital">Digital — $10 monthly</option>
+            </select>
+          </label>
+          <label>
+            Password
+            <input
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              minlength="8"
+              required
+            />
+          </label>
+          <label>
+            Confirm password
+            <input
+              name="confirm-password"
+              type="password"
+              autocomplete="new-password"
+              minlength="8"
+              required
+            />
+          </label>
+          <button class="plan-button" type="submit">Register</button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <a class="wordmark" href="index.html">AURORA</a>
+      <p>Independent voices. New perspectives.</p>
+      <a href="stories.html"
+        >Explore stories <span aria-hidden="true">↗</span></a
+      >
+    </footer>
+  </body>
+</html>
